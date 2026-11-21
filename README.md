@@ -1,59 +1,65 @@
 # Alberto Cárdenas · Beto Alien 👋
 
-**Senior Data Engineer** building data platforms at scale — and the engines underneath them.
+**Senior Data Analyst (7 yrs) · Mid-level Data Engineer (3 yrs)**
+I turn messy data into dashboards leaders trust and pipelines that keep running. I also build the engines underneath them in Rust.
 
-I work at the intersection of **data engineering**, **systems programming**, and **AI-assisted analytics**. During the day I build production pipelines for Fortune 500 clients. The rest of the time I build the tools I wish existed.
+📍 Remote · U.S. & Mexico · 🟢 **Open to work** · ✉️ [alberto@astrakira.com](mailto:alberto@astrakira.com)
+
+---
+
+## Work with me
+
+| If you need | I deliver |
+|---|---|
+| **BI & dashboards** | Executive Tableau / Power BI dashboards, semantic layers, row-level security, BI migrations |
+| **Data pipelines** | Spark, Airflow, dbt, Snowflake, Iceberg and AWS pipelines with data quality and reconciliation built in |
+| **Data resilience** | A data-continuity assessment: critical dependencies, recovery times, and the 3–5 priority fixes |
+| **Data tooling** | Fast, lean tools in Python and Rust when off-the-shelf software is too slow or too heavy |
+
+10+ years across analytics, BI and data engineering for Fortune 500 clients in U.S. environments (a global payments company and a Fortune 100 technology company, among others).
+Tableau Desktop Specialist · Tableau Public Featured Author (2022) · Author of a Tableau book on Amazon.
 
 ---
 
 ## What I've built
 
 ### ⚡ [PardoX](https://github.com/betoalien/PardoX) — Rust-based DataFrame engine
-A high-performance data engine with a Rust core and SDKs for Python, Node.js, and PHP.  
-Think: single-node Spark alternative, ~4.6 GB/s read throughput, 640M+ rows, zero cluster overhead.  
+A high-performance data engine with a Rust core and SDKs for Python, Node.js and PHP.
+A single-node alternative to Spark for workloads that don't need a cluster: ~4.6 GB/s read throughput, 640M+ rows, zero cluster overhead.
 `pip install pardox` · [pardox.io](https://pardox.io)
 
 ### 🐘 [Lyger PHP Framework](https://github.com/betoalien/Lyger-PHP-Framework) — PHP framework with a Rust FFI backend
-Always-alive workers. Zero-copy database queries. 313× faster CRUD than Laravel in benchmarks.  
-PHP doesn't have to be slow. Lyger proves it.  
+Always-alive workers and zero-copy database queries. 313× faster CRUD than Laravel in my benchmarks.
 `composer create-project betoalien/lyger`
 
 ### ⚽ [World Cup 2026 Predictor](https://github.com/betoalien/World-Cup-Predictor) — Monte Carlo tournament simulator
-10,000 full-tournament simulations across 104 matches and 48 teams.  
-Spain placed 3rd in championship probability — and won. Built entirely on PardoX, not pandas.  
+10,000 full-tournament simulations across 104 matches and 48 teams, built entirely on PardoX, not pandas.
+Spain ranked 3rd in championship probability — and won.
 [Read the full analysis on Medium →](https://medium.com/@albertocardenascom)
 
 ---
 
-## What I work with
+## Stack
 
-**Day job:** Apache Spark (PySpark & Scala) · Apache Iceberg · Kafka · Airflow · dbt · Snowflake · PostgreSQL · AWS · FastAPI · Docker · Python · SQL
-
-**Building:** Rust · PHP · JavaScript · TypeScript · Linux (Ubuntu & Slackware)
-
-**Currently exploring:** AI Agents · LangChain · RAG workflows · natural-language interfaces for data
+**Analytics & BI:** Tableau (Desktop/Server/Cloud) · Power BI · Apache Superset · Semantic layers · RLS
+**Data engineering:** Python · SQL · Apache Spark (PySpark & Scala) · Iceberg · Kafka · Airflow · dbt · Snowflake · PostgreSQL · AWS · FastAPI · Docker
+**Building:** Rust · PHP · JavaScript · TypeScript · Linux
+**Exploring:** AI agents · LangChain · RAG · natural-language interfaces for data
 
 ---
 
-## What I'm open to
+## What I'm looking for
 
-I'm a **passive candidate** — stable, selective, and not in a rush. That said, I'm genuinely interested in:
+- **Senior Data Analyst / BI / Data Visualization** roles, remote, U.S. or Mexico
+- **Mid-level Data Engineer / Analytics Engineer** roles, remote, long-term
+- **Consulting engagements** through [Astra Kira](mailto:alberto@astrakira.com) with a clear scope: dashboards, pipelines, data resilience
 
-- **Technical collaborations** on funded, concrete projects — not open-ended "let's explore" conversations
-- **CTO or technical co-founder roles** where the product has clear scope and a data/AI core
-- **Senior Data Engineering or BI Engineering roles** — remote, long-term, with U.S. or Mexico teams
-
-If you have something specific in mind, lead with the problem. I'll tell you fast whether I can help.
+If you have a concrete problem, lead with it. I'll tell you fast whether I can help.
 
 ---
 
 ## Find me
 
-- 🌐 [albertocardenas.com](https://www.albertocardenas.com)
-- 💼 [LinkedIn](https://www.linkedin.com/in/albertocardenasd/)
-- 🐦 [X / Twitter](https://x.com/albertocardenas)
-- 📦 [PardoX](https://pardox.io) · `pip install pardox`
-
----
+🌐 [albertocardenas.com](https://www.albertocardenas.com) · 💼 [LinkedIn](https://www.linkedin.com/in/albertocardenasd/) · 🐦 [X](https://x.com/albertocardenas) · 📦 [PardoX](https://pardox.io)
 
 *"I would like to change the world, but they won't give me the source code."*
