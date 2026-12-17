@@ -3,7 +3,7 @@
 **Senior Data Analyst (7 yrs) · Mid-level Data Engineer (3 yrs)**
 I turn messy data into dashboards leaders trust and pipelines that keep running. I also build the engines underneath them in Rust.
 
-📍 Remote · U.S. & Mexico · 🟢 **Open to work** · ✉️ [alberto@astrakira.com](mailto:alberto@astrakira.com)
+📍 Remote · U.S. & Mexico · 🟢 **Open to work** · ✉️ [iam@albertocardenas.com](mailto:iam@albertocardenas.com) · 🔐 [PGP key](https://pgp.betoalien.com/albertocardenas.asc)
 
 ---
 
@@ -35,7 +35,7 @@ Always-alive workers and zero-copy database queries. 313× faster CRUD than Lara
 ### ⚽ [World Cup 2026 Predictor](https://github.com/betoalien/World-Cup-Predictor) — Monte Carlo tournament simulator
 10,000 full-tournament simulations across 104 matches and 48 teams, built entirely on PardoX, not pandas.
 Spain ranked 3rd in championship probability — and won.
-[Read the full analysis on Medium →](https://medium.com/@albertocardenascom)
+[Read the full analysis on Medium →](https://medium.com/@albertocardenasdom)
 
 ---
 
@@ -52,7 +52,7 @@ Spain ranked 3rd in championship probability — and won.
 
 - **Senior Data Analyst / BI / Data Visualization** roles, remote, U.S. or Mexico
 - **Mid-level Data Engineer / Analytics Engineer** roles, remote, long-term
-- **Consulting engagements** through [Astra Kira](mailto:alberto@astrakira.com) with a clear scope: dashboards, pipelines, data resilience
+- **Consulting engagements** through [Astra Kira](https://www.astrakira.com) with a clear scope: dashboards, pipelines, data resilience
 
 If you have a concrete problem, lead with it. I'll tell you fast whether I can help.
 
@@ -60,6 +60,20 @@ If you have a concrete problem, lead with it. I'll tell you fast whether I can h
 
 ## Find me
 
-🌐 [albertocardenas.com](https://www.albertocardenas.com) · 💼 [LinkedIn](https://www.linkedin.com/in/albertocardenasd/) · 🐦 [X](https://x.com/albertocardenas) · 📦 [PardoX](https://pardox.io)
+🌐 [albertocardenas.com](https://www.albertocardenas.com) · 💼 [LinkedIn](https://www.linkedin.com/in/albertocardenasd/) · 🐦 [X](https://x.com/albertocardenas) · 📦 [PardoX](https://pardox.io)<br>
+✍️ [Medium](https://medium.com/@albertocardenasdom) · 🦋 [Bluesky](https://bsky.app/profile/albertocardenas.bsky.social) · 🔐 [Infosec.exchange](https://infosec.exchange/@betoalien) · 💀 [DEF CON Social](https://defcon.social/@albertocardenas)
+
+### 🔐 Encrypted email
+
+Want to send something private? Encrypt it with my [PGP public key](https://pgp.betoalien.com/albertocardenas.asc) and write to **iam@albertocardenas.com**.
+
+```
+Fingerprint: CBF8 24DF 347D C697 CD4B  DA03 4D8B 7A1F 2398 B060
+```
+
+```bash
+curl -s https://pgp.betoalien.com/albertocardenas.asc | gpg --import
+gpg --fingerprint iam@albertocardenas.com
+```
 
 *"I would like to change the world, but they won't give me the source code."*
