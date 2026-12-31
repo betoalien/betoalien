@@ -3,7 +3,7 @@
 **Senior Data Analyst (7 yrs) · Mid-level Data Engineer (3 yrs)**
 I turn messy data into dashboards leaders trust and pipelines that keep running. I also build the engines underneath them in Rust.
 
-📍 Remote · U.S. & Mexico · 🟢 **Open to work** · ✉️ [iam@albertocardenas.com](mailto:iam@albertocardenas.com) · 🔐 [PGP key](https://pgp.betoalien.com/albertocardenas.asc)
+📍 Remote · U.S. & Mexico · 🟢 **Open to work** · ✉️ `iam ([at]) albertocardenas.com` · 🔐 [PGP key](https://pgp.betoalien.com/albertocardenas.asc)
 
 ---
 
@@ -65,7 +65,7 @@ If you have a concrete problem, lead with it. I'll tell you fast whether I can h
 
 ### 🔐 Encrypted email
 
-Want to send something private? Encrypt it with my [PGP public key](https://pgp.betoalien.com/albertocardenas.asc) and write to **iam@albertocardenas.com**.
+Want to send something private? Encrypt it with my [PGP public key](https://pgp.betoalien.com/albertocardenas.asc) and write to `iam ([at]) albertocardenas.com`.
 
 ```
 Fingerprint: CBF8 24DF 347D C697 CD4B  DA03 4D8B 7A1F 2398 B060
@@ -73,7 +73,9 @@ Fingerprint: CBF8 24DF 347D C697 CD4B  DA03 4D8B 7A1F 2398 B060
 
 ```bash
 curl -s https://pgp.betoalien.com/albertocardenas.asc | gpg --import
-gpg --fingerprint iam@albertocardenas.com
+gpg --fingerprint 4D8B7A1F2398B060
 ```
+
+<sub>⚠️ Any phishing, scam or fraud attempt sent to this address is reported directly to the competent authorities in the United States (FBI IC3) and to INTERPOL.</sub>
 
 *"I would like to change the world, but they won't give me the source code."*
